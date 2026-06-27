@@ -1,0 +1,23 @@
+# T20 Fantasy Impact Model
+
+ML-driven T20 cricket fantasy team optimizer. Trains LightGBM models on historical ball-by-ball T20 data to predict batting runs and bowling impact, then builds an optimal Dream11-style XI under credit and role constraints.
+
+## What it does
+
+- **Part A — Offline Training**: Ingests T20 ball-by-ball CSVs, engineers career/form/usage features per player, and trains dual LightGBM models (mean + P90 quantile) for batting runs and bowling impact score.
+- **Part B — Match Day Engine**: Loads trained artifacts, scores a given match squad (ML prediction + reliability/market/selection adjustments), and optimizes an 11-player team respecting role minimums (WK/BAT/BOWL/AR) and a 100-credit budget. Assigns Captain/Vice-Captain by upside-weighted scoring.
+
+## Stack
+
+- Python, pandas, numpy
+- LightGBM (mean + quantile regression)
+- joblib (model persistence), pyarrow/parquet (history storage)
+
+## Structure
+
+- `t20-model.ipynb` — full pipeline: training (Part A) and match-day team optimization (Part B)
+- `artifacts/` — generated models, player history, and global stats (produced by training)
+
+## Usage
+
+Run Part A on a directory of T20 ball-by-ball + `_info.csv` files to produce `artifacts/`. Run Part B with a `MATCH_SQUAD` list of available players to get a projected optimal XI with captain/vice-captain picks.
