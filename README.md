@@ -16,6 +16,7 @@ ML-driven T20 cricket fantasy team optimizer. Trains LightGBM models on historic
 ## Structure
 
 - `t20-model.ipynb` — full pipeline: training (Part A) and match-day team optimization (Part B)
+- `cricket-betting.ipynb` — alternate training pipeline (XGBoost/LightGBM/BayesianRidge) for cricket player performance prediction
 - `artifacts/` — generated models, player history, and global stats (produced by training)
 
 ## Usage
