@@ -22,3 +22,15 @@ ML-driven T20 cricket fantasy team optimizer. Trains LightGBM models on historic
 ## Usage
 
 Run Part A on a directory of T20 ball-by-ball + `_info.csv` files to produce `artifacts/`. Run Part B with a `MATCH_SQUAD` list of available players to get a projected optimal XI with captain/vice-captain picks.
+
+---
+
+## Author
+
+**Jeyadev R** · AI/ML Engineer & Full-Stack Developer · Chennai, India
+
+- Portfolio: [jeyadev.dev](https://jeyadev.dev/projects/t20-fantasy-impact-model)
+- GitHub: [@jeyadev-jd](https://github.com/jeyadev-jd)
+- LinkedIn: [r-jeyadev](https://www.linkedin.com/in/r-jeyadev)
+
+If this project is useful to you, a ⭐ on the repo helps others find it.
